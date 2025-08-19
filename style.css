@@ -1,0 +1,145 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #0f2027;
+  background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+  color: white;
+}
+
+/* Navbar */
+header {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+nav .logo span {
+  color: #00ffcc;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+nav ul li a:hover {
+  color: #00ffcc;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 40px;
+}
+.hero-text h1 {
+  font-size: 42px;
+}
+.hero-text span {
+  color: #00ffcc;
+}
+.hero-text p {
+  margin: 15px 0;
+}
+.hero-text .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #00ffcc;
+  color: black;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.hero-text .btn:hover {
+  background: white;
+}
+.hero-img img {
+  width: 250px;
+  border-radius: 50%;
+  border: 5px solid #00ffcc;
+}
+
+/* Sections */
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #00ffcc;
+}
+
+/* Skills */
+.skills .skill-list {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.skills .skill {
+  background: #1e3c72;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Projects */
+.projects .project-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.projects .card {
+  background: #1e3c72;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  transition: 0.3s;
+}
+.projects .card:hover {
+  background: #00ffcc;
+  color: black;
+}
+
+/* Contact */
+.contact a {
+  color: #00ffcc;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: black;
+  padding: 20px;
+  text-align: center;
+}
